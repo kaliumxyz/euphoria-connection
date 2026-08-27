@@ -2,8 +2,8 @@
 const ws = require('ws');
 
 class connection extends ws {
-    constructor(room = 'test', human = 0, uri = 'wss://euphoria.io', options = { origin: 'https://euphoria.io'}, ...callback) {
-        options.origin = options.origin ? options.origin : 'https://euphoria.io';
+    constructor(room = 'test', human = 0, uri = 'wss://euphoria.leet.nu', options = { origin: 'https://euphoria.leet.nu'}, ...callback) {
+        options.origin = options.origin ? options.origin : 'https://euphoria.leet.nu';
         super(`${uri}/room/${room}/ws?h=${human}`, options);
 
         this.cookie = '';
